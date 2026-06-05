@@ -1,0 +1,1223 @@
+{
+  "appBuild" : "19",
+  "appVersion" : "1.3.0",
+  "cellBackgrounds" : [
+
+  ],
+  "columnCount" : 20,
+  "placements" : [
+    {
+      "origin" : {
+        "column" : 1,
+        "row" : 1
+      },
+      "size" : {
+        "columns" : 6,
+        "rows" : 3
+      },
+      "widgetInstanceID" : "20835B51-873B-4A81-BC8E-617D18017DAC",
+      "widgetTypeID" : "app.monotools.pegboard.countdown"
+    },
+    {
+      "origin" : {
+        "column" : 7,
+        "row" : 3
+      },
+      "size" : {
+        "columns" : 3,
+        "rows" : 4
+      },
+      "widgetInstanceID" : "CCF0E053-846A-4816-84DD-4D60D6690DA6",
+      "widgetTypeID" : "app.monotools.pegboard.countdown"
+    },
+    {
+      "origin" : {
+        "column" : 7,
+        "row" : 1
+      },
+      "size" : {
+        "columns" : 14,
+        "rows" : 2
+      },
+      "widgetInstanceID" : "EFE3F31B-30BA-4D2A-BA7F-A77B6040A3CA",
+      "widgetTypeID" : "app.monotools.pegboard.note"
+    },
+    {
+      "origin" : {
+        "column" : 1,
+        "row" : 4
+      },
+      "size" : {
+        "columns" : 6,
+        "rows" : 5
+      },
+      "widgetInstanceID" : "FE7BD28D-B653-4F63-93C5-04093AF0F618",
+      "widgetTypeID" : "app.monotools.pegboard.todo"
+    },
+    {
+      "origin" : {
+        "column" : 1,
+        "row" : 18
+      },
+      "size" : {
+        "columns" : 20,
+        "rows" : 3
+      },
+      "widgetInstanceID" : "25E14A31-0411-4C1B-88B3-7F318D2D40A0",
+      "widgetTypeID" : "app.monotools.pegboard.timeline"
+    },
+    {
+      "origin" : {
+        "column" : 7,
+        "row" : 7
+      },
+      "size" : {
+        "columns" : 3,
+        "rows" : 3
+      },
+      "widgetInstanceID" : "26C5C94E-D666-4220-AF9F-F386CEB6A8AD",
+      "widgetTypeID" : "app.monotools.pegboard.sprint"
+    },
+    {
+      "origin" : {
+        "column" : 1,
+        "row" : 9
+      },
+      "size" : {
+        "columns" : 1,
+        "rows" : 1
+      },
+      "widgetInstanceID" : "09EE4F24-428A-4FFA-9913-F13CE6143565",
+      "widgetTypeID" : "app.monotools.pegboard.colorpicker"
+    },
+    {
+      "origin" : {
+        "column" : 2,
+        "row" : 9
+      },
+      "size" : {
+        "columns" : 1,
+        "rows" : 1
+      },
+      "widgetInstanceID" : "811D59CD-9053-439D-AF67-01FDC806139A",
+      "widgetTypeID" : "app.monotools.pegboard.colorpicker"
+    },
+    {
+      "origin" : {
+        "column" : 3,
+        "row" : 9
+      },
+      "size" : {
+        "columns" : 1,
+        "rows" : 1
+      },
+      "widgetInstanceID" : "362CB77B-55BD-49F0-A91C-8587B4B3F953",
+      "widgetTypeID" : "app.monotools.pegboard.colorpicker"
+    },
+    {
+      "origin" : {
+        "column" : 4,
+        "row" : 9
+      },
+      "size" : {
+        "columns" : 1,
+        "rows" : 1
+      },
+      "widgetInstanceID" : "FADA1C78-A96F-4268-A6D2-E209462ACA20",
+      "widgetTypeID" : "app.monotools.pegboard.colorpicker"
+    },
+    {
+      "origin" : {
+        "column" : 5,
+        "row" : 9
+      },
+      "size" : {
+        "columns" : 1,
+        "rows" : 1
+      },
+      "widgetInstanceID" : "82FBAA49-4D61-4E06-A7DB-CE040AA35FF0",
+      "widgetTypeID" : "app.monotools.pegboard.colorpicker"
+    },
+    {
+      "origin" : {
+        "column" : 4,
+        "row" : 10
+      },
+      "size" : {
+        "columns" : 3,
+        "rows" : 3
+      },
+      "widgetInstanceID" : "37D0DCE2-33AB-4F5F-98D4-1C271260FC3D",
+      "widgetTypeID" : "app.monotools.pegboard.stopwatch"
+    },
+    {
+      "origin" : {
+        "column" : 14,
+        "row" : 3
+      },
+      "size" : {
+        "columns" : 7,
+        "rows" : 6
+      },
+      "widgetInstanceID" : "1B048418-C8E6-4E90-9C8F-5CF3889A21B3",
+      "widgetTypeID" : "app.monotools.pegboard.agenda"
+    },
+    {
+      "origin" : {
+        "column" : 11,
+        "row" : 9
+      },
+      "size" : {
+        "columns" : 1,
+        "rows" : 1
+      },
+      "widgetInstanceID" : "60B370D9-F8A1-4FAA-915A-7D70A8044DBD",
+      "widgetTypeID" : "app.monotools.pegboard.emojipicker"
+    },
+    {
+      "origin" : {
+        "column" : 12,
+        "row" : 9
+      },
+      "size" : {
+        "columns" : 1,
+        "rows" : 1
+      },
+      "widgetInstanceID" : "A5572109-1283-4F40-8197-693283677801",
+      "widgetTypeID" : "app.monotools.pegboard.emojipicker"
+    },
+    {
+      "origin" : {
+        "column" : 10,
+        "row" : 3
+      },
+      "size" : {
+        "columns" : 4,
+        "rows" : 5
+      },
+      "widgetInstanceID" : "B4F62A57-AE3C-40C8-B9B9-7F1F1A8E7924",
+      "widgetTypeID" : "app.monotools.pegboard.pomodoro"
+    },
+    {
+      "origin" : {
+        "column" : 7,
+        "row" : 16
+      },
+      "size" : {
+        "columns" : 3,
+        "rows" : 2
+      },
+      "widgetInstanceID" : "8E06EC5A-E296-4D1B-8D41-31867A4F71BE",
+      "widgetTypeID" : "app.monotools.pegboard.networkspeed"
+    },
+    {
+      "origin" : {
+        "column" : 18,
+        "row" : 9
+      },
+      "size" : {
+        "columns" : 3,
+        "rows" : 3
+      },
+      "widgetInstanceID" : "B20D12ED-8697-4E13-8D70-89711B4BF2D6",
+      "widgetTypeID" : "app.monotools.pegboard.cpu"
+    },
+    {
+      "origin" : {
+        "column" : 15,
+        "row" : 9
+      },
+      "size" : {
+        "columns" : 1,
+        "rows" : 1
+      },
+      "widgetInstanceID" : "E31ED385-E9FA-4D85-B239-C087B46AF615",
+      "widgetTypeID" : "app.monotools.pegboard.emojipicker"
+    },
+    {
+      "origin" : {
+        "column" : 13,
+        "row" : 9
+      },
+      "size" : {
+        "columns" : 1,
+        "rows" : 1
+      },
+      "widgetInstanceID" : "AA371936-C761-4B54-AF56-BE6195ABB010",
+      "widgetTypeID" : "app.monotools.pegboard.emojipicker"
+    },
+    {
+      "origin" : {
+        "column" : 18,
+        "row" : 12
+      },
+      "size" : {
+        "columns" : 3,
+        "rows" : 3
+      },
+      "widgetInstanceID" : "7C331381-15A5-4F10-B590-29C9D0BB42AF",
+      "widgetTypeID" : "app.monotools.pegboard.memory"
+    },
+    {
+      "origin" : {
+        "column" : 6,
+        "row" : 9
+      },
+      "size" : {
+        "columns" : 1,
+        "rows" : 1
+      },
+      "widgetInstanceID" : "75EF60B8-F514-470F-86E3-23CB51EF6FB5",
+      "widgetTypeID" : "app.monotools.pegboard.screencolorextractor"
+    },
+    {
+      "origin" : {
+        "column" : 14,
+        "row" : 9
+      },
+      "size" : {
+        "columns" : 1,
+        "rows" : 1
+      },
+      "widgetInstanceID" : "B8CD7E08-1675-4207-BEE8-7A0E798AFD20",
+      "widgetTypeID" : "app.monotools.pegboard.emojipicker"
+    },
+    {
+      "origin" : {
+        "column" : 16,
+        "row" : 9
+      },
+      "size" : {
+        "columns" : 1,
+        "rows" : 1
+      },
+      "widgetInstanceID" : "670A0348-ADB6-4371-8F1D-08001B9CF36A",
+      "widgetTypeID" : "app.monotools.pegboard.emojipicker"
+    },
+    {
+      "origin" : {
+        "column" : 7,
+        "row" : 10
+      },
+      "size" : {
+        "columns" : 11,
+        "rows" : 6
+      },
+      "widgetInstanceID" : "04EF267E-C2C9-48C8-8975-B1ADDFEBEE42",
+      "widgetTypeID" : "app.monotools.pegboard.chart.line"
+    },
+    {
+      "origin" : {
+        "column" : 1,
+        "row" : 13
+      },
+      "size" : {
+        "columns" : 6,
+        "rows" : 1
+      },
+      "widgetInstanceID" : "AA719C58-0102-4472-8AFD-3AD72747FBF1",
+      "widgetTypeID" : "app.monotools.pegboard.filelink"
+    },
+    {
+      "origin" : {
+        "column" : 1,
+        "row" : 14
+      },
+      "size" : {
+        "columns" : 6,
+        "rows" : 1
+      },
+      "widgetInstanceID" : "6236D6B9-5E10-464D-9E48-29D9126BDC19",
+      "widgetTypeID" : "app.monotools.pegboard.bookmarks"
+    },
+    {
+      "origin" : {
+        "column" : 1,
+        "row" : 15
+      },
+      "size" : {
+        "columns" : 6,
+        "rows" : 1
+      },
+      "widgetInstanceID" : "7229419B-7E5B-4B35-8687-384405F57ACD",
+      "widgetTypeID" : "app.monotools.pegboard.snippets"
+    },
+    {
+      "origin" : {
+        "column" : 1,
+        "row" : 16
+      },
+      "size" : {
+        "columns" : 2,
+        "rows" : 2
+      },
+      "widgetInstanceID" : "119DA0B2-330F-4212-8722-7C6EB28B76A4",
+      "widgetTypeID" : "app.monotools.pegboard.applauncher"
+    },
+    {
+      "origin" : {
+        "column" : 3,
+        "row" : 16
+      },
+      "size" : {
+        "columns" : 2,
+        "rows" : 2
+      },
+      "widgetInstanceID" : "EC1B0576-7D11-4B68-97C2-285A9761BFBF",
+      "widgetTypeID" : "app.monotools.pegboard.applauncher"
+    },
+    {
+      "origin" : {
+        "column" : 5,
+        "row" : 16
+      },
+      "size" : {
+        "columns" : 2,
+        "rows" : 2
+      },
+      "widgetInstanceID" : "FA6DC0DB-65CA-4473-ABC2-9D9EEDE44F4A",
+      "widgetTypeID" : "app.monotools.pegboard.applauncher"
+    },
+    {
+      "origin" : {
+        "column" : 10,
+        "row" : 17
+      },
+      "size" : {
+        "columns" : 8,
+        "rows" : 1
+      },
+      "widgetInstanceID" : "5251158E-8FDE-4EDB-A8E8-EED7EFC15951",
+      "widgetTypeID" : "app.monotools.pegboard.chart.bargauge"
+    },
+    {
+      "origin" : {
+        "column" : 10,
+        "row" : 16
+      },
+      "size" : {
+        "columns" : 8,
+        "rows" : 1
+      },
+      "widgetInstanceID" : "F0DF8F40-E454-4456-96FF-1690A030B52E",
+      "widgetTypeID" : "app.monotools.pegboard.chart.bargauge"
+    },
+    {
+      "origin" : {
+        "column" : 18,
+        "row" : 15
+      },
+      "size" : {
+        "columns" : 3,
+        "rows" : 3
+      },
+      "widgetInstanceID" : "520885A7-47CA-4057-A8EA-809772DCDA99",
+      "widgetTypeID" : "app.monotools.pegboard.chart.pie"
+    },
+    {
+      "origin" : {
+        "column" : 1,
+        "row" : 10
+      },
+      "size" : {
+        "columns" : 3,
+        "rows" : 3
+      },
+      "widgetInstanceID" : "10CB1BB4-DF07-4042-B904-D0B97DE5EA0D",
+      "widgetTypeID" : "app.monotools.pegboard.chart.ringgauge"
+    }
+  ],
+  "rowCount" : 20,
+  "version" : 1,
+  "widgetSnapshots" : {
+    "04EF267E-C2C9-48C8-8975-B1ADDFEBEE42" : {
+      "defaults" : {
+
+      },
+      "typeID" : "app.monotools.pegboard.chart.line"
+    },
+    "09EE4F24-428A-4FFA-9913-F13CE6143565" : {
+      "defaults" : {
+        "widget.colorpicker.custom" : {
+          "t" : "s",
+          "v" : ""
+        },
+        "widget.colorpicker.custom.09EE4F24-428A-4FFA-9913-F13CE6143565" : {
+          "t" : "s",
+          "v" : ""
+        },
+        "widget.colorpicker.format" : {
+          "t" : "s",
+          "v" : "HEX"
+        },
+        "widget.colorpicker.format.09EE4F24-428A-4FFA-9913-F13CE6143565" : {
+          "t" : "s",
+          "v" : "HEX"
+        },
+        "widget.colorpicker.hex" : {
+          "t" : "s",
+          "v" : "#FF2600"
+        },
+        "widget.colorpicker.hex.09EE4F24-428A-4FFA-9913-F13CE6143565" : {
+          "t" : "s",
+          "v" : "#FF2600"
+        }
+      },
+      "typeID" : "app.monotools.pegboard.colorpicker"
+    },
+    "10CB1BB4-DF07-4042-B904-D0B97DE5EA0D" : {
+      "defaults" : {
+
+      },
+      "typeID" : "app.monotools.pegboard.chart.ringgauge"
+    },
+    "119DA0B2-330F-4212-8722-7C6EB28B76A4" : {
+      "defaults" : {
+
+      },
+      "typeID" : "app.monotools.pegboard.applauncher"
+    },
+    "1B048418-C8E6-4E90-9C8F-5CF3889A21B3" : {
+      "defaults" : {
+        "widget.agenda.showcompleted" : {
+          "t" : "b",
+          "v" : true
+        },
+        "widget.agenda.showdate" : {
+          "t" : "b",
+          "v" : true
+        },
+        "widget.agenda.showfreeslots" : {
+          "t" : "b",
+          "v" : false
+        }
+      },
+      "typeID" : "app.monotools.pegboard.agenda"
+    },
+    "20835B51-873B-4A81-BC8E-617D18017DAC" : {
+      "defaults" : {
+        "widget.countdown.durInterval" : {
+          "t" : "d",
+          "v" : 1500
+        },
+        "widget.countdown.durInterval.20835B51-873B-4A81-BC8E-617D18017DAC" : {
+          "t" : "d",
+          "v" : 1500
+        },
+        "widget.countdown.durStart" : {
+          "t" : "d",
+          "v" : 1774754402.213826
+        },
+        "widget.countdown.durStart.20835B51-873B-4A81-BC8E-617D18017DAC" : {
+          "t" : "d",
+          "v" : 1774754402.213826
+        },
+        "widget.countdown.fixedTarget" : {
+          "t" : "d",
+          "v" : 1774756202.213825
+        },
+        "widget.countdown.fixedTarget.20835B51-873B-4A81-BC8E-617D18017DAC" : {
+          "t" : "d",
+          "v" : 1774756202.213825
+        },
+        "widget.countdown.fixedTotal" : {
+          "t" : "d",
+          "v" : 1800
+        },
+        "widget.countdown.fixedTotal.20835B51-873B-4A81-BC8E-617D18017DAC" : {
+          "t" : "d",
+          "v" : 0
+        },
+        "widget.countdown.isFinished" : {
+          "t" : "b",
+          "v" : false
+        },
+        "widget.countdown.isFinished.20835B51-873B-4A81-BC8E-617D18017DAC" : {
+          "t" : "b",
+          "v" : false
+        },
+        "widget.countdown.mode" : {
+          "t" : "s",
+          "v" : "recurring"
+        },
+        "widget.countdown.mode.20835B51-873B-4A81-BC8E-617D18017DAC" : {
+          "t" : "s",
+          "v" : "recurring"
+        },
+        "widget.countdown.notifyEnabled" : {
+          "t" : "b",
+          "v" : true
+        },
+        "widget.countdown.notifyEnabled.20835B51-873B-4A81-BC8E-617D18017DAC" : {
+          "t" : "b",
+          "v" : true
+        },
+        "widget.countdown.recDay" : {
+          "t" : "i",
+          "v" : 10
+        },
+        "widget.countdown.recDay.20835B51-873B-4A81-BC8E-617D18017DAC" : {
+          "t" : "i",
+          "v" : 5
+        },
+        "widget.countdown.recHour" : {
+          "t" : "i",
+          "v" : 9
+        },
+        "widget.countdown.recHour.20835B51-873B-4A81-BC8E-617D18017DAC" : {
+          "t" : "i",
+          "v" : 9
+        },
+        "widget.countdown.recMin" : {
+          "t" : "i",
+          "v" : 0
+        },
+        "widget.countdown.recMin.20835B51-873B-4A81-BC8E-617D18017DAC" : {
+          "t" : "i",
+          "v" : 0
+        },
+        "widget.countdown.recMonth" : {
+          "t" : "i",
+          "v" : 1
+        },
+        "widget.countdown.recMonth.20835B51-873B-4A81-BC8E-617D18017DAC" : {
+          "t" : "i",
+          "v" : 1
+        },
+        "widget.countdown.recMonthDay" : {
+          "t" : "i",
+          "v" : 1
+        },
+        "widget.countdown.recMonthDay.20835B51-873B-4A81-BC8E-617D18017DAC" : {
+          "t" : "i",
+          "v" : 1
+        },
+        "widget.countdown.recType" : {
+          "t" : "s",
+          "v" : "monthly"
+        },
+        "widget.countdown.recType.20835B51-873B-4A81-BC8E-617D18017DAC" : {
+          "t" : "s",
+          "v" : "monthly"
+        },
+        "widget.countdown.recWeekday" : {
+          "t" : "i",
+          "v" : 2
+        },
+        "widget.countdown.recWeekday.20835B51-873B-4A81-BC8E-617D18017DAC" : {
+          "t" : "i",
+          "v" : 2
+        },
+        "widget.countdown.soundEnabled" : {
+          "t" : "b",
+          "v" : true
+        },
+        "widget.countdown.soundEnabled.20835B51-873B-4A81-BC8E-617D18017DAC" : {
+          "t" : "b",
+          "v" : true
+        },
+        "widget.countdown.soundName" : {
+          "t" : "s",
+          "v" : "Blow"
+        },
+        "widget.countdown.soundName.20835B51-873B-4A81-BC8E-617D18017DAC" : {
+          "t" : "s",
+          "v" : "Blow"
+        },
+        "widget.countdown.title" : {
+          "t" : "s",
+          "v" : "Pay Day"
+        },
+        "widget.countdown.title.20835B51-873B-4A81-BC8E-617D18017DAC" : {
+          "t" : "s",
+          "v" : "Pay Day"
+        }
+      },
+      "typeID" : "app.monotools.pegboard.countdown"
+    },
+    "25E14A31-0411-4C1B-88B3-7F318D2D40A0" : {
+      "defaults" : {
+        "widget.timeline.events" : {
+          "t" : "s",
+          "v" : "[{\"title\":\"Milestone1\",\"date\":799290000,\"id\":\"6FDB3B88-E911-44A4-84BF-D49AB99AB13F\"},{\"title\":\"Milestone2\",\"date\":801968400,\"id\":\"155C487F-EC2E-4328-8D1D-DFFE7A90DCAC\"},{\"id\":\"20C52F0E-017B-42D4-A363-C556A6CE8991\",\"date\":804560400,\"title\":\"Milestone3\"},{\"id\":\"361410F7-7A1A-4EA3-B89D-4196381E3053\",\"date\":807238800,\"title\":\"Milestone4\"}]"
+        },
+        "widget.timeline.events.25E14A31-0411-4C1B-88B3-7F318D2D40A0" : {
+          "t" : "x",
+          "v" : "W3siaWQiOiJCQjE0MzRCQy1CMjc1LTQ0MUMtQUI4Ni0zRUY5NEE3RDkxNkIiLCJkYXRlIjo3OTE2MDA0MDAsInRpdGxlIjoiTWlsZXN0b25lMSJ9LHsiaWQiOiIyQzA0MUIyRC05NDhFLTQ5QTYtOTlGQi0wOUQzRDg5MUEzRjciLCJkYXRlIjo3OTQwMTk2MDAsInRpdGxlIjoiTWlsZXN0b25lMiJ9LHsiaWQiOiIwNjIxQTMwOS1BMUE5LTQyM0MtOTA1MS0xQTZCRTFEMTczM0QiLCJkYXRlIjo3OTc5MDc2MDAsInRpdGxlIjoiTWlsZXN0b25lMyJ9LHsiaWQiOiI5REU5Qzg3My1EOUJCLTQ5NkEtQkY5Qi0zMTQ1Q0M0Q0I1NUYiLCJkYXRlIjo4MDE5Njg0MDAsInRpdGxlIjoiTWlsZXN0b25lNCJ9XQ=="
+        },
+        "widget.timeline.showPast" : {
+          "t" : "b",
+          "v" : true
+        },
+        "widget.timeline.showPast.25E14A31-0411-4C1B-88B3-7F318D2D40A0" : {
+          "t" : "b",
+          "v" : true
+        }
+      },
+      "typeID" : "app.monotools.pegboard.timeline"
+    },
+    "26C5C94E-D666-4220-AF9F-F386CEB6A8AD" : {
+      "defaults" : {
+        "widget.sprint.record" : {
+          "t" : "s",
+          "v" : "{\"startDate\":801936000,\"endDate\":804441600,\"instanceID\":\"26C5C94E-D666-4220-AF9F-F386CEB6A8AD\",\"name\":\"Sprint\",\"id\":\"FD0457B7-AC17-457C-A37D-E0976FCF841D\"}"
+        },
+        "widget.sprint.record.26C5C94E-D666-4220-AF9F-F386CEB6A8AD" : {
+          "t" : "x",
+          "v" : "eyJuYW1lIjoiU3ByaW50Iiwic3RhcnREYXRlIjo3OTM5ODcyMDAsImVuZERhdGUiOjc5NjU3OTIwMCwiaWQiOiJDQTgzRTNEMy00QkZGLTQzOEQtQkREQi05QkJCQkM0NTgxRDciLCJpbnN0YW5jZUlEIjoiMjZDNUM5NEUtRDY2Ni00MjIwLUFGOUYtRjM4NkNFQjZBOEFEIn0="
+        }
+      },
+      "typeID" : "app.monotools.pegboard.sprint"
+    },
+    "362CB77B-55BD-49F0-A91C-8587B4B3F953" : {
+      "defaults" : {
+        "widget.colorpicker.custom" : {
+          "t" : "s",
+          "v" : ""
+        },
+        "widget.colorpicker.custom.362CB77B-55BD-49F0-A91C-8587B4B3F953" : {
+          "t" : "s",
+          "v" : ""
+        },
+        "widget.colorpicker.format" : {
+          "t" : "s",
+          "v" : "HEX"
+        },
+        "widget.colorpicker.format.362CB77B-55BD-49F0-A91C-8587B4B3F953" : {
+          "t" : "s",
+          "v" : "HEX"
+        },
+        "widget.colorpicker.hex" : {
+          "t" : "s",
+          "v" : "#FFFB00"
+        },
+        "widget.colorpicker.hex.362CB77B-55BD-49F0-A91C-8587B4B3F953" : {
+          "t" : "s",
+          "v" : "#FFFB00"
+        }
+      },
+      "typeID" : "app.monotools.pegboard.colorpicker"
+    },
+    "37D0DCE2-33AB-4F5F-98D4-1C271260FC3D" : {
+      "defaults" : {
+
+      },
+      "typeID" : "app.monotools.pegboard.stopwatch"
+    },
+    "520885A7-47CA-4057-A8EA-809772DCDA99" : {
+      "defaults" : {
+
+      },
+      "typeID" : "app.monotools.pegboard.chart.pie"
+    },
+    "5251158E-8FDE-4EDB-A8E8-EED7EFC15951" : {
+      "defaults" : {
+
+      },
+      "typeID" : "app.monotools.pegboard.chart.bargauge"
+    },
+    "60B370D9-F8A1-4FAA-915A-7D70A8044DBD" : {
+      "defaults" : {
+        "widget.emojipicker.insertDirectly" : {
+          "t" : "b",
+          "v" : true
+        },
+        "widget.emojipicker.item" : {
+          "t" : "s",
+          "v" : "🥳"
+        }
+      },
+      "typeID" : "app.monotools.pegboard.emojipicker"
+    },
+    "6236D6B9-5E10-464D-9E48-29D9126BDC19" : {
+      "defaults" : {
+        "widget.bookmarks.title" : {
+          "t" : "s",
+          "v" : "Google"
+        },
+        "widget.bookmarks.urlString" : {
+          "t" : "s",
+          "v" : "www.google.com"
+        }
+      },
+      "typeID" : "app.monotools.pegboard.bookmarks"
+    },
+    "670A0348-ADB6-4371-8F1D-08001B9CF36A" : {
+      "defaults" : {
+        "widget.emojipicker.item" : {
+          "t" : "s",
+          "v" : "❄︎"
+        }
+      },
+      "typeID" : "app.monotools.pegboard.emojipicker"
+    },
+    "7229419B-7E5B-4B35-8687-384405F57ACD" : {
+      "defaults" : {
+        "widget.snippets.label" : {
+          "t" : "s",
+          "v" : "hi"
+        },
+        "widget.snippets.showLabel" : {
+          "t" : "b",
+          "v" : true
+        },
+        "widget.snippets.showText" : {
+          "t" : "b",
+          "v" : true
+        },
+        "widget.snippets.text" : {
+          "t" : "s",
+          "v" : "hello, {{name}}"
+        }
+      },
+      "typeID" : "app.monotools.pegboard.snippets"
+    },
+    "75EF60B8-F514-470F-86E3-23CB51EF6FB5" : {
+      "defaults" : {
+        "widget.screencolorextractor.format" : {
+          "t" : "s",
+          "v" : "HEX"
+        },
+        "widget.screencolorextractor.hex" : {
+          "t" : "s",
+          "v" : "#FFFFFF"
+        }
+      },
+      "typeID" : "app.monotools.pegboard.screencolorextractor"
+    },
+    "7C331381-15A5-4F10-B590-29C9D0BB42AF" : {
+      "defaults" : {
+        "widget.memory.settings" : {
+          "t" : "x",
+          "v" : "eyJkaXNwbGF5TW9kZSI6InBlcmNlbnRhZ2UiLCJ3YXJuVGhyZXNob2xkIjowLjgsImNyaXRUaHJlc2hvbGQiOjAuOTV9"
+        }
+      },
+      "typeID" : "app.monotools.pegboard.memory"
+    },
+    "811D59CD-9053-439D-AF67-01FDC806139A" : {
+      "defaults" : {
+        "widget.colorpicker.custom" : {
+          "t" : "s",
+          "v" : ""
+        },
+        "widget.colorpicker.custom.811D59CD-9053-439D-AF67-01FDC806139A" : {
+          "t" : "s",
+          "v" : ""
+        },
+        "widget.colorpicker.format" : {
+          "t" : "s",
+          "v" : "HEX"
+        },
+        "widget.colorpicker.format.811D59CD-9053-439D-AF67-01FDC806139A" : {
+          "t" : "s",
+          "v" : "HEX"
+        },
+        "widget.colorpicker.hex" : {
+          "t" : "s",
+          "v" : "#FF9300"
+        },
+        "widget.colorpicker.hex.811D59CD-9053-439D-AF67-01FDC806139A" : {
+          "t" : "s",
+          "v" : "#FF9300"
+        }
+      },
+      "typeID" : "app.monotools.pegboard.colorpicker"
+    },
+    "82FBAA49-4D61-4E06-A7DB-CE040AA35FF0" : {
+      "defaults" : {
+        "widget.colorpicker.custom" : {
+          "t" : "s",
+          "v" : ""
+        },
+        "widget.colorpicker.custom.82FBAA49-4D61-4E06-A7DB-CE040AA35FF0" : {
+          "t" : "s",
+          "v" : ""
+        },
+        "widget.colorpicker.format" : {
+          "t" : "s",
+          "v" : "HEX"
+        },
+        "widget.colorpicker.format.82FBAA49-4D61-4E06-A7DB-CE040AA35FF0" : {
+          "t" : "s",
+          "v" : "HEX"
+        },
+        "widget.colorpicker.hex" : {
+          "t" : "s",
+          "v" : "#00FDFF"
+        },
+        "widget.colorpicker.hex.82FBAA49-4D61-4E06-A7DB-CE040AA35FF0" : {
+          "t" : "s",
+          "v" : "#00FDFF"
+        }
+      },
+      "typeID" : "app.monotools.pegboard.colorpicker"
+    },
+    "8E06EC5A-E296-4D1B-8D41-31867A4F71BE" : {
+      "defaults" : {
+        "widget.networkspeed.settings" : {
+          "t" : "x",
+          "v" : "eyJ1bml0IjoiQXV0byIsInNob3dJbk1lbnVCYXIiOnRydWUsInNob3dEb3dubG9hZCI6dHJ1ZSwic2hvd1VwbG9hZCI6dHJ1ZX0="
+        }
+      },
+      "typeID" : "app.monotools.pegboard.networkspeed"
+    },
+    "A5572109-1283-4F40-8197-693283677801" : {
+      "defaults" : {
+        "widget.emojipicker.insertDirectly" : {
+          "t" : "b",
+          "v" : true
+        },
+        "widget.emojipicker.item" : {
+          "t" : "s",
+          "v" : "🙂"
+        }
+      },
+      "typeID" : "app.monotools.pegboard.emojipicker"
+    },
+    "AA371936-C761-4B54-AF56-BE6195ABB010" : {
+      "defaults" : {
+        "widget.emojipicker.insertDirectly" : {
+          "t" : "b",
+          "v" : true
+        },
+        "widget.emojipicker.item" : {
+          "t" : "s",
+          "v" : "😎"
+        }
+      },
+      "typeID" : "app.monotools.pegboard.emojipicker"
+    },
+    "AA719C58-0102-4472-8AFD-3AD72747FBF1" : {
+      "defaults" : {
+
+      },
+      "typeID" : "app.monotools.pegboard.filelink"
+    },
+    "B20D12ED-8697-4E13-8D70-89711B4BF2D6" : {
+      "defaults" : {
+        "widget.cpu.settings" : {
+          "t" : "x",
+          "v" : "eyJjcml0VGhyZXNob2xkIjowLjc1LCJ3YXJuVGhyZXNob2xkIjowLjV9"
+        }
+      },
+      "typeID" : "app.monotools.pegboard.cpu"
+    },
+    "B4F62A57-AE3C-40C8-B9B9-7F1F1A8E7924" : {
+      "defaults" : {
+        "widget.pomodoro.bad" : {
+          "t" : "i",
+          "v" : 1
+        },
+        "widget.pomodoro.good" : {
+          "t" : "i",
+          "v" : 4
+        },
+        "widget.pomodoro.settings" : {
+          "t" : "x",
+          "v" : "eyJzb3VuZE5hbWUiOiJHbGFzcyIsImZvY3VzRHVyYXRpb24iOjE1MDAsImxvbmdCcmVha0FmdGVyIjo0LCJzaG9ydEJyZWFrIjozMDAsImxvbmdCcmVhayI6OTAwLCJzb3VuZEVuYWJsZWQiOmZhbHNlLCJhdXRvU3RhcnQiOnRydWUsIm5vdGlmeUVuYWJsZWQiOnRydWUsImRhaWx5UmVzZXQiOnRydWUsImJhZFRvbWF0b1RocmVzaG9sZCI6NjAsInRyYWNraW5nRW5hYmxlZCI6dHJ1ZX0="
+        }
+      },
+      "typeID" : "app.monotools.pegboard.pomodoro"
+    },
+    "B8CD7E08-1675-4207-BEE8-7A0E798AFD20" : {
+      "defaults" : {
+        "widget.emojipicker.item" : {
+          "t" : "s",
+          "v" : "❤️"
+        }
+      },
+      "typeID" : "app.monotools.pegboard.emojipicker"
+    },
+    "CCF0E053-846A-4816-84DD-4D60D6690DA6" : {
+      "defaults" : {
+        "widget.countdown.durInterval" : {
+          "t" : "d",
+          "v" : 1800
+        },
+        "widget.countdown.durInterval.CCF0E053-846A-4816-84DD-4D60D6690DA6" : {
+          "t" : "d",
+          "v" : 1800
+        },
+        "widget.countdown.durStart" : {
+          "t" : "d",
+          "v" : 1780659701.345974
+        },
+        "widget.countdown.durStart.CCF0E053-846A-4816-84DD-4D60D6690DA6" : {
+          "t" : "d",
+          "v" : 1774778646.682306
+        },
+        "widget.countdown.fixedTarget" : {
+          "t" : "d",
+          "v" : 1774756387.1561608
+        },
+        "widget.countdown.fixedTarget.CCF0E053-846A-4816-84DD-4D60D6690DA6" : {
+          "t" : "d",
+          "v" : 1774756387.1561608
+        },
+        "widget.countdown.fixedTotal" : {
+          "t" : "d",
+          "v" : 1800
+        },
+        "widget.countdown.fixedTotal.CCF0E053-846A-4816-84DD-4D60D6690DA6" : {
+          "t" : "d",
+          "v" : 0
+        },
+        "widget.countdown.isFinished" : {
+          "t" : "b",
+          "v" : false
+        },
+        "widget.countdown.isFinished.CCF0E053-846A-4816-84DD-4D60D6690DA6" : {
+          "t" : "b",
+          "v" : false
+        },
+        "widget.countdown.mode" : {
+          "t" : "s",
+          "v" : "duration"
+        },
+        "widget.countdown.mode.CCF0E053-846A-4816-84DD-4D60D6690DA6" : {
+          "t" : "s",
+          "v" : "duration"
+        },
+        "widget.countdown.notifyEnabled" : {
+          "t" : "b",
+          "v" : true
+        },
+        "widget.countdown.notifyEnabled.CCF0E053-846A-4816-84DD-4D60D6690DA6" : {
+          "t" : "b",
+          "v" : false
+        },
+        "widget.countdown.recDay" : {
+          "t" : "i",
+          "v" : 1
+        },
+        "widget.countdown.recDay.CCF0E053-846A-4816-84DD-4D60D6690DA6" : {
+          "t" : "i",
+          "v" : 1
+        },
+        "widget.countdown.recHour" : {
+          "t" : "i",
+          "v" : 9
+        },
+        "widget.countdown.recHour.CCF0E053-846A-4816-84DD-4D60D6690DA6" : {
+          "t" : "i",
+          "v" : 9
+        },
+        "widget.countdown.recMin" : {
+          "t" : "i",
+          "v" : 0
+        },
+        "widget.countdown.recMin.CCF0E053-846A-4816-84DD-4D60D6690DA6" : {
+          "t" : "i",
+          "v" : 0
+        },
+        "widget.countdown.recMonth" : {
+          "t" : "i",
+          "v" : 1
+        },
+        "widget.countdown.recMonth.CCF0E053-846A-4816-84DD-4D60D6690DA6" : {
+          "t" : "i",
+          "v" : 1
+        },
+        "widget.countdown.recMonthDay" : {
+          "t" : "i",
+          "v" : 1
+        },
+        "widget.countdown.recMonthDay.CCF0E053-846A-4816-84DD-4D60D6690DA6" : {
+          "t" : "i",
+          "v" : 1
+        },
+        "widget.countdown.recType" : {
+          "t" : "s",
+          "v" : "daily"
+        },
+        "widget.countdown.recType.CCF0E053-846A-4816-84DD-4D60D6690DA6" : {
+          "t" : "s",
+          "v" : "daily"
+        },
+        "widget.countdown.recWeekday" : {
+          "t" : "i",
+          "v" : 2
+        },
+        "widget.countdown.recWeekday.CCF0E053-846A-4816-84DD-4D60D6690DA6" : {
+          "t" : "i",
+          "v" : 2
+        },
+        "widget.countdown.soundEnabled" : {
+          "t" : "b",
+          "v" : true
+        },
+        "widget.countdown.soundEnabled.CCF0E053-846A-4816-84DD-4D60D6690DA6" : {
+          "t" : "b",
+          "v" : true
+        },
+        "widget.countdown.soundName" : {
+          "t" : "s",
+          "v" : "Glass"
+        },
+        "widget.countdown.soundName.CCF0E053-846A-4816-84DD-4D60D6690DA6" : {
+          "t" : "s",
+          "v" : "Glass"
+        },
+        "widget.countdown.title" : {
+          "t" : "s",
+          "v" : "30 min"
+        },
+        "widget.countdown.title.CCF0E053-846A-4816-84DD-4D60D6690DA6" : {
+          "t" : "s",
+          "v" : "30 min"
+        }
+      },
+      "typeID" : "app.monotools.pegboard.countdown"
+    },
+    "E31ED385-E9FA-4D85-B239-C087B46AF615" : {
+      "defaults" : {
+        "widget.emojipicker.insertDirectly" : {
+          "t" : "b",
+          "v" : true
+        },
+        "widget.emojipicker.item" : {
+          "t" : "s",
+          "v" : "➤"
+        }
+      },
+      "typeID" : "app.monotools.pegboard.emojipicker"
+    },
+    "EC1B0576-7D11-4B68-97C2-285A9761BFBF" : {
+      "defaults" : {
+
+      },
+      "typeID" : "app.monotools.pegboard.applauncher"
+    },
+    "EFE3F31B-30BA-4D2A-BA7F-A77B6040A3CA" : {
+      "defaults" : {
+        "widget.note.alignment" : {
+          "t" : "i",
+          "v" : 1
+        },
+        "widget.note.alignment.EFE3F31B-30BA-4D2A-BA7F-A77B6040A3CA" : {
+          "t" : "i",
+          "v" : 0
+        },
+        "widget.note.content" : {
+          "t" : "s",
+          "v" : "The only thing standing in your way is yourself"
+        },
+        "widget.note.content.EFE3F31B-30BA-4D2A-BA7F-A77B6040A3CA" : {
+          "t" : "s",
+          "v" : "The only thing standing in your way is yourself"
+        },
+        "widget.note.fontFamily" : {
+          "t" : "s",
+          "v" : "Times New Roman"
+        },
+        "widget.note.fontFamily.EFE3F31B-30BA-4D2A-BA7F-A77B6040A3CA" : {
+          "t" : "s",
+          "v" : "Times New Roman"
+        },
+        "widget.note.fontSize" : {
+          "t" : "d",
+          "v" : 18
+        },
+        "widget.note.fontSize.EFE3F31B-30BA-4D2A-BA7F-A77B6040A3CA" : {
+          "t" : "d",
+          "v" : 18
+        },
+        "widget.note.isBold" : {
+          "t" : "b",
+          "v" : false
+        },
+        "widget.note.isBold.EFE3F31B-30BA-4D2A-BA7F-A77B6040A3CA" : {
+          "t" : "b",
+          "v" : false
+        },
+        "widget.note.isEditable" : {
+          "t" : "b",
+          "v" : true
+        },
+        "widget.note.isItalic" : {
+          "t" : "b",
+          "v" : true
+        },
+        "widget.note.isItalic.EFE3F31B-30BA-4D2A-BA7F-A77B6040A3CA" : {
+          "t" : "b",
+          "v" : true
+        },
+        "widget.note.textColorHex" : {
+          "t" : "s",
+          "v" : "#LABEL"
+        },
+        "widget.note.textColorHex.EFE3F31B-30BA-4D2A-BA7F-A77B6040A3CA" : {
+          "t" : "s",
+          "v" : "#LABEL"
+        },
+        "widget.note.verticalAlignment" : {
+          "t" : "i",
+          "v" : 0
+        }
+      },
+      "typeID" : "app.monotools.pegboard.note"
+    },
+    "F0DF8F40-E454-4456-96FF-1690A030B52E" : {
+      "defaults" : {
+
+      },
+      "typeID" : "app.monotools.pegboard.chart.bargauge"
+    },
+    "FA6DC0DB-65CA-4473-ABC2-9D9EEDE44F4A" : {
+      "defaults" : {
+
+      },
+      "typeID" : "app.monotools.pegboard.applauncher"
+    },
+    "FADA1C78-A96F-4268-A6D2-E209462ACA20" : {
+      "defaults" : {
+        "widget.colorpicker.custom" : {
+          "t" : "s",
+          "v" : ""
+        },
+        "widget.colorpicker.custom.FADA1C78-A96F-4268-A6D2-E209462ACA20" : {
+          "t" : "s",
+          "v" : ""
+        },
+        "widget.colorpicker.format" : {
+          "t" : "s",
+          "v" : "HEX"
+        },
+        "widget.colorpicker.format.FADA1C78-A96F-4268-A6D2-E209462ACA20" : {
+          "t" : "s",
+          "v" : "HEX"
+        },
+        "widget.colorpicker.hex" : {
+          "t" : "s",
+          "v" : "#00F900"
+        },
+        "widget.colorpicker.hex.FADA1C78-A96F-4268-A6D2-E209462ACA20" : {
+          "t" : "s",
+          "v" : "#00F900"
+        }
+      },
+      "typeID" : "app.monotools.pegboard.colorpicker"
+    },
+    "FE7BD28D-B653-4F63-93C5-04093AF0F618" : {
+      "defaults" : {
+        "widget.todo.autohide" : {
+          "t" : "b",
+          "v" : false
+        },
+        "widget.todo.autohide.FE7BD28D-B653-4F63-93C5-04093AF0F618" : {
+          "t" : "b",
+          "v" : false
+        },
+        "widget.todo.list" : {
+          "t" : "s",
+          "v" : "7D453BB8-4E4D-47C0-A1EC-B7C45B1F30D4"
+        },
+        "widget.todo.list.FE7BD28D-B653-4F63-93C5-04093AF0F618" : {
+          "t" : "s",
+          "v" : "7D453BB8-4E4D-47C0-A1EC-B7C45B1F30D4"
+        }
+      },
+      "typeID" : "app.monotools.pegboard.todo"
+    }
+  }
+}
